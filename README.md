@@ -69,10 +69,20 @@ The expected cash flows are discounted using the specified interest rate, while 
 
 ## Project Objectives
 
-- Understand the fundamentals of term assurance products.
-- Apply financial calculations to insurance premium computation.
-- Develop a practical financial calculator using structured input parameters.
-- Improve understanding of insurance product pricing and premium computation.
+- Understand the application of the Equivalence Principle in term assurance premium calculations.
+- Apply the AM92 Mortality Table to estimate mortality-related cash flows.
+- Calculate Net and Gross Premiums using the Expected Present Value (EPV) approach.
+- Understand the impact of age and different actuarial assumptions on premium calculations.
+- Perform sensitivity testing to analyse how changes in individual assumptions affect the calculated premiums.
+- Apply Excel functions to develop a structured and interactive premium estimation framework.
+
+  ## Age Analysis & Sensitivity Testing
+
+### Age Analysis
+Analysed how the calculated term assurance premium varies with the policyholder's age, demonstrating the relationship between increasing age and mortality risk.
+
+### Sensitivity Testing
+Performed sensitivity analysis by increasing and decreasing one input assumption at a time while keeping other assumptions constant, to examine the impact of changes in individual parameters on the calculated premium.
 
 ## Limitations
 
