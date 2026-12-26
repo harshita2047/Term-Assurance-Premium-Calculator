@@ -106,6 +106,9 @@ The following enhancements could improve the calculator's functionality and make
 - Introduce additional features such as taxes, different underwriting classes and monthly premium payment options.
 - Implement validation tests to identify incorrect inputs and flag unexpected calculation results.
 
+  ## Mortality data:
+AM92 assured lives table (UK experience, 1991–94), Continuous Mortality Investigation, published in CMI Report 17 (1999), © Institute and Faculty of Actuaries. The table is not included in this repository.
+
 ## Author
 
 **HARSHITA GOEL**
